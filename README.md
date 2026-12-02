@@ -2,7 +2,7 @@
 
 Real swimming for your Roblox game. Drag it in, set it up in 2 minutes.
 
-System by **@skaterstudios**. Shared free by **@momentumcash**. Free to use in your games, no credit needed.
+Shared free by **@momentumcash**. Free to use in your games, no credit needed.
 
 ▶ **[Watch the video](pics/trailer.mp4)**
 
@@ -49,4 +49,4 @@ Finally add a big part tagged "Water" and press Play to check I can swim.
 
 ## Licence
 
-Made by [@skaterstudios](https://skaterstudios.com). Free to use in your games, no credit needed. Never sell this system or put it behind a paywall.
+Free to use in your games, no credit needed.
